@@ -1071,23 +1071,6 @@
     }
   },
   {
-    "title": "Mesa Redonda Navideña",
-    "source": "distrito",
-    "start": "2026-12-16T19:00:00",
-    "end": "2026-12-16T21:00:00",
-    "allDay": false,
-    "y": 2026,
-    "m": 11,
-    "d": 16,
-    "comp": 1797447600000,
-    "backgroundColor": "#2563eb",
-    "borderColor": "transparent",
-    "extendedProps": {
-      "location": "Tropa XXV La Legendaria\\, 9VW4+G8X\\, Bayamón\\, 00961\\, Puerto Rico",
-      "description": ""
-    }
-  },
-  {
     "title": "Camping Crew 808",
     "source": "tropa",
     "start": "2026-12-18",
