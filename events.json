@@ -884,23 +884,6 @@
     }
   },
   {
-    "title": "Reunión Regular del Crew",
-    "source": "tropa",
-    "start": "2026-11-14T09:00:00",
-    "end": "2026-11-14T12:00:00",
-    "allDay": false,
-    "y": 2026,
-    "m": 10,
-    "d": 14,
-    "comp": 1794646800000,
-    "backgroundColor": "#4c1d95",
-    "borderColor": "transparent",
-    "extendedProps": {
-      "location": "El Caney de la Tropa 808\\, 9VX4+5H\\, Bayamón\\, 00961\\, Puerto Rico",
-      "description": ""
-    }
-  },
-  {
     "title": "Reunión Regular - Clase B/Anaranjado / Junta de Repaso / Reunión de Padres",
     "source": "tropa",
     "start": "2026-11-14T09:00:00",
@@ -914,6 +897,23 @@
     "borderColor": "transparent",
     "extendedProps": {
       "location": "CANEY Tropa 808\\, Bayamón",
+      "description": ""
+    }
+  },
+  {
+    "title": "Reunión Regular del Crew",
+    "source": "tropa",
+    "start": "2026-11-14T09:00:00",
+    "end": "2026-11-14T12:00:00",
+    "allDay": false,
+    "y": 2026,
+    "m": 10,
+    "d": 14,
+    "comp": 1794646800000,
+    "backgroundColor": "#4c1d95",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "El Caney de la Tropa 808\\, 9VX4+5H\\, Bayamón\\, 00961\\, Puerto Rico",
       "description": ""
     }
   },
@@ -1139,6 +1139,23 @@
     }
   },
   {
+    "title": "Induction Experience",
+    "source": "oa",
+    "start": "2027-01-22",
+    "end": "2027-01-25",
+    "allDay": true,
+    "y": 2027,
+    "m": 0,
+    "d": 22,
+    "comp": 1800576000000,
+    "backgroundColor": "#dc2626",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "Guajataka Scout Reservation\\, 93CJ+4V\\, PR-119 Km 23.9\\, San Sebastián\\, 00669\\, Puerto Rico",
+      "description": "<p>Capacitación OA</p><p>Referencia de fecha y horario: fuente consultada el 20 de octubre de 2026. Horas de Puerto Rico.<br>Horario según la ficha general del calendario conciliar. Difiere del horario diurno que tenía este evento; pendiente de confirmación con la coordinación.<br>Fuente: https://scoutingevent.com/?OrgKey=BSA661&amp;calendarID=694679</p>"
+    }
+  },
+  {
     "title": "Reunión Regular - Clase C/Verde / Reunión de Padres / Conf. SM / Junta de Repaso",
     "source": "tropa",
     "start": "2027-01-23T09:00:00",
@@ -1156,23 +1173,6 @@
     }
   },
   {
-    "title": "Seminario Liderato OA",
-    "source": "oa",
-    "start": "2027-01-24T19:00:00",
-    "end": "2027-01-24T21:00:00",
-    "allDay": false,
-    "y": 2027,
-    "m": 0,
-    "d": 24,
-    "comp": 1800817200000,
-    "backgroundColor": "#dc2626",
-    "borderColor": "transparent",
-    "extendedProps": {
-      "location": "",
-      "description": "<p>Capacitación OA</p><p>Referencia de fecha y horario: fuente consultada el 20 de octubre de 2026. Horas de Puerto Rico.<br>Horario según la ficha general del calendario conciliar. Difiere del horario diurno que tenía este evento; pendiente de confirmación con la coordinación.<br>Fuente: https://scoutingevent.com/?OrgKey=BSA661&amp;calendarID=694679</p>"
-    }
-  },
-  {
     "title": "Campamento de Adelanto",
     "source": "tropa",
     "start": "2027-01-29T17:00:00",
@@ -1187,6 +1187,312 @@
     "extendedProps": {
       "location": "",
       "description": "Campamento de Tropa"
+    }
+  },
+  {
+    "title": "Retorno",
+    "source": "oa",
+    "start": "2027-02-19",
+    "end": "2027-02-22",
+    "allDay": true,
+    "y": 2027,
+    "m": 1,
+    "d": 19,
+    "comp": 1802995200000,
+    "backgroundColor": "#dc2626",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "",
+      "description": ""
+    }
+  },
+  {
+    "title": "Venturee 2027",
+    "source": "distrito",
+    "start": "2027-02-19",
+    "end": "2027-02-22",
+    "allDay": true,
+    "y": 2027,
+    "m": 1,
+    "d": 19,
+    "comp": 1802995200000,
+    "backgroundColor": "#2563eb",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "",
+      "description": ""
+    }
+  },
+  {
+    "title": "Cena de Aguilas",
+    "source": "distrito",
+    "start": "2027-03-07",
+    "end": "2027-03-08",
+    "allDay": true,
+    "y": 2027,
+    "m": 2,
+    "d": 7,
+    "comp": 1804377600000,
+    "backgroundColor": "#2563eb",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "",
+      "description": ""
+    }
+  },
+  {
+    "title": "Camporee Distrito 1",
+    "source": "distrito",
+    "start": "2027-03-12",
+    "end": "2027-03-15",
+    "allDay": true,
+    "y": 2027,
+    "m": 2,
+    "d": 12,
+    "comp": 1804809600000,
+    "backgroundColor": "#2563eb",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "",
+      "description": ""
+    }
+  },
+  {
+    "title": "Brothehood",
+    "source": "oa",
+    "start": "2027-03-20",
+    "end": "2027-03-22",
+    "allDay": true,
+    "y": 2027,
+    "m": 2,
+    "d": 20,
+    "comp": 1805500800000,
+    "backgroundColor": "#dc2626",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "Guajataka Scout Reservation\\, 93CJ+4V\\, PR-119 Km 23.9\\, San Sebastián\\, 00669\\, Puerto Rico",
+      "description": ""
+    }
+  },
+  {
+    "title": "NYLT",
+    "source": "distrito",
+    "start": "2027-04-09",
+    "end": "2027-04-12",
+    "allDay": true,
+    "y": 2027,
+    "m": 3,
+    "d": 9,
+    "comp": 1807228800000,
+    "backgroundColor": "#2563eb",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "Guajataka Scout Reservation\\, 93CJ+4V\\, PR-119 Km 23.9\\, San Sebastián\\, 00669\\, Puerto Rico",
+      "description": ""
+    }
+  },
+  {
+    "title": "High Adventure",
+    "source": "oa",
+    "start": "2027-04-23",
+    "end": "2027-04-26",
+    "allDay": true,
+    "y": 2027,
+    "m": 3,
+    "d": 23,
+    "comp": 1808438400000,
+    "backgroundColor": "#dc2626",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "",
+      "description": ""
+    }
+  },
+  {
+    "title": "NYLT",
+    "source": "distrito",
+    "start": "2027-04-30",
+    "end": "2027-05-03",
+    "allDay": true,
+    "y": 2027,
+    "m": 3,
+    "d": 30,
+    "comp": 1809043200000,
+    "backgroundColor": "#2563eb",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "Guajataka Scout Reservation\\, 93CJ+4V\\, PR-119 Km 23.9\\, San Sebastián\\, 00669\\, Puerto Rico",
+      "description": ""
+    }
+  },
+  {
+    "title": "Ordalia",
+    "source": "oa",
+    "start": "2027-05-21",
+    "end": "2027-05-24",
+    "allDay": true,
+    "y": 2027,
+    "m": 4,
+    "d": 21,
+    "comp": 1810857600000,
+    "backgroundColor": "#dc2626",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "Guajataka Scout Reservation\\, 93CJ+4V\\, PR-119 Km 23.9\\, San Sebastián\\, 00669\\, Puerto Rico",
+      "description": ""
+    }
+  },
+  {
+    "title": "Ordalia",
+    "source": "oa",
+    "start": "2027-06-18",
+    "end": "2027-06-21",
+    "allDay": true,
+    "y": 2027,
+    "m": 5,
+    "d": 18,
+    "comp": 1813276800000,
+    "backgroundColor": "#dc2626",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "Guajataka Scout Reservation\\, 93CJ+4V\\, PR-119 Km 23.9\\, San Sebastián\\, 00669\\, Puerto Rico",
+      "description": ""
+    }
+  },
+  {
+    "title": "Guajataka Verano 2027",
+    "source": "distrito",
+    "start": "2027-07-25",
+    "end": "2027-08-01",
+    "allDay": true,
+    "y": 2027,
+    "m": 6,
+    "d": 25,
+    "comp": 1816473600000,
+    "backgroundColor": "#2563eb",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "Guajataka Scout Reservation\\, 93CJ+4V\\, PR-119 Km 23.9\\, San Sebastián\\, 00669\\, Puerto Rico",
+      "description": ""
+    }
+  },
+  {
+    "title": "Ordalia",
+    "source": "oa",
+    "start": "2027-08-06",
+    "end": "2027-08-09",
+    "allDay": true,
+    "y": 2027,
+    "m": 7,
+    "d": 6,
+    "comp": 1817510400000,
+    "backgroundColor": "#dc2626",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "Guajataka Scout Reservation\\, 93CJ+4V\\, PR-119 Km 23.9\\, San Sebastián\\, 00669\\, Puerto Rico",
+      "description": ""
+    }
+  },
+  {
+    "title": "Brothehood",
+    "source": "oa",
+    "start": "2027-09-11",
+    "end": "2027-09-13",
+    "allDay": true,
+    "y": 2027,
+    "m": 8,
+    "d": 11,
+    "comp": 1820620800000,
+    "backgroundColor": "#dc2626",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "Guajataka Scout Reservation\\, 93CJ+4V\\, PR-119 Km 23.9\\, San Sebastián\\, 00669\\, Puerto Rico",
+      "description": ""
+    }
+  },
+  {
+    "title": "NYLT",
+    "source": "distrito",
+    "start": "2027-09-17",
+    "end": "2027-09-20",
+    "allDay": true,
+    "y": 2027,
+    "m": 8,
+    "d": 17,
+    "comp": 1821139200000,
+    "backgroundColor": "#2563eb",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "Guajataka Scout Reservation\\, 93CJ+4V\\, PR-119 Km 23.9\\, San Sebastián\\, 00669\\, Puerto Rico",
+      "description": ""
+    }
+  },
+  {
+    "title": "NYLT",
+    "source": "distrito",
+    "start": "2027-10-15",
+    "end": "2027-10-18",
+    "allDay": true,
+    "y": 2027,
+    "m": 9,
+    "d": 15,
+    "comp": 1823558400000,
+    "backgroundColor": "#2563eb",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "Guajataka Scout Reservation\\, 93CJ+4V\\, PR-119 Km 23.9\\, San Sebastián\\, 00669\\, Puerto Rico",
+      "description": ""
+    }
+  },
+  {
+    "title": "Guateke",
+    "source": "oa",
+    "start": "2027-10-22",
+    "end": "2027-10-25",
+    "allDay": true,
+    "y": 2027,
+    "m": 9,
+    "d": 22,
+    "comp": 1824163200000,
+    "backgroundColor": "#dc2626",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "",
+      "description": ""
+    }
+  },
+  {
+    "title": "Convención",
+    "source": "oa",
+    "start": "2027-12-05",
+    "end": "2027-12-06",
+    "allDay": true,
+    "y": 2027,
+    "m": 11,
+    "d": 5,
+    "comp": 1827964800000,
+    "backgroundColor": "#dc2626",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "",
+      "description": ""
+    }
+  },
+  {
+    "title": "Guajataka Navidad 2027",
+    "source": "distrito",
+    "start": "2027-12-26",
+    "end": "2027-12-31",
+    "allDay": true,
+    "y": 2027,
+    "m": 11,
+    "d": 26,
+    "comp": 1829779200000,
+    "backgroundColor": "#2563eb",
+    "borderColor": "transparent",
+    "extendedProps": {
+      "location": "Guajataka Scout Reservation\\, 93CJ+4V\\, PR-119 Km 23.9\\, San Sebastián\\, 00669\\, Puerto Rico",
+      "description": ""
     }
   }
 ]
